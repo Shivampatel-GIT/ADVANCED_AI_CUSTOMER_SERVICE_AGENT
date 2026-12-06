@@ -1,0 +1,27 @@
+
+COMPANY REFUND POLICY
+
+1. Damaged Products
+Customers can request a refund for products
+that arrive damaged. Damage must be reported
+within 48 hours of delivery.
+
+2. Refund Eligibility
+The order must be verified in the company
+database before a refund request is accepted.
+
+3. Refund Processing
+Eligible refund requests are initially marked
+as PENDING.
+
+4. Refund Approval
+Refunds above Rs. 25,000 require manual
+approval from a senior support manager.
+
+5. Duplicate Requests
+Customers cannot submit multiple active
+refund requests for the same order.
+
+6. Refund Timeline
+After approval, the payment team processes
+the refund within 5 to 7 business days.

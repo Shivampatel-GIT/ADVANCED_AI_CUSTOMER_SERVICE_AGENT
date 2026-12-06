@@ -1,0 +1,12 @@
+
+streamlit
+pandas
+scikit-learn
+numpy
+python-dotenv
+google-genai
+sentence-transformers
+faiss-cpu
+pytest
+bcrypt
+langgraph
